@@ -1,0 +1,204 @@
+{
+ "hfs_hosts": {
+  "hfs01": "10.20.5.15"
+ },
+ "events": [
+  {
+   "kind": "http",
+   "ts": "2026-11-20T08:00:00",
+   "server": "hfs01",
+   "src_ip": "198.51.100.20",
+   "method": "POST",
+   "path": "/~/api/loginSrp1",
+   "status": 200,
+   "cookie": null,
+   "bytes": 0
+  },
+  {
+   "kind": "http",
+   "ts": "2026-11-20T08:00:01",
+   "server": "hfs01",
+   "src_ip": "198.51.100.20",
+   "method": "POST",
+   "path": "/~/api/loginSrp2",
+   "status": 200,
+   "cookie": "hfs_http=legit1",
+   "bytes": 0
+  },
+  {
+   "kind": "http",
+   "ts": "2026-11-20T08:01:00",
+   "server": "hfs01",
+   "src_ip": "198.51.100.20",
+   "method": "GET",
+   "path": "/~/api/get_config",
+   "status": 200,
+   "cookie": "hfs_http=legit1",
+   "bytes": 0
+  },
+  {
+   "kind": "http",
+   "ts": "2026-11-20T09:00:00",
+   "server": "hfs01",
+   "src_ip": "192.0.2.44",
+   "method": "GET",
+   "path": "/public/installer.zip",
+   "status": 200,
+   "cookie": null,
+   "bytes": 900000
+  },
+  {
+   "kind": "http",
+   "ts": "2026-11-20T10:00:00",
+   "server": "hfs01",
+   "src_ip": "10.20.9.3",
+   "method": "PUT",
+   "path": "/uploads/report0.pdf",
+   "status": 200,
+   "cookie": null,
+   "bytes": 50000
+  },
+  {
+   "kind": "http",
+   "ts": "2026-11-20T10:01:00",
+   "server": "hfs01",
+   "src_ip": "10.20.9.3",
+   "method": "PUT",
+   "path": "/uploads/report1.pdf",
+   "status": 200,
+   "cookie": null,
+   "bytes": 50000
+  },
+  {
+   "kind": "http",
+   "ts": "2026-11-21T02:14:00",
+   "server": "hfs01",
+   "src_ip": "203.0.113.77",
+   "method": "GET",
+   "path": "/~/api/get_config",
+   "status": 200,
+   "cookie": "hfs_http=forged",
+   "bytes": 0
+  },
+  {
+   "kind": "http",
+   "ts": "2026-11-21T02:14:05",
+   "server": "hfs01",
+   "src_ip": "203.0.113.77",
+   "method": "POST",
+   "path": "/~/api/add_account",
+   "status": 200,
+   "cookie": "hfs_http=forged",
+   "bytes": 0
+  },
+  {
+   "kind": "http",
+   "ts": "2026-11-21T02:13:00",
+   "server": "hfs01",
+   "src_ip": "203.0.113.90",
+   "method": "GET",
+   "path": "/~/admin/",
+   "status": 401,
+   "cookie": "hfs_http=junk",
+   "bytes": 0
+  },
+  {
+   "kind": "http",
+   "ts": "2026-11-21T02:20:00",
+   "server": "hfs01",
+   "src_ip": "203.0.113.77",
+   "method": "PUT",
+   "path": "/uploads/cp_0.tgz",
+   "status": 200,
+   "cookie": null,
+   "bytes": 2000000
+  },
+  {
+   "kind": "http",
+   "ts": "2026-11-21T02:21:00",
+   "server": "hfs01",
+   "src_ip": "203.0.113.77",
+   "method": "PUT",
+   "path": "/uploads/cp_1.tgz",
+   "status": 200,
+   "cookie": null,
+   "bytes": 2000000
+  },
+  {
+   "kind": "http",
+   "ts": "2026-11-21T02:22:00",
+   "server": "hfs01",
+   "src_ip": "203.0.113.77",
+   "method": "PUT",
+   "path": "/uploads/cp_2.tgz",
+   "status": 200,
+   "cookie": null,
+   "bytes": 2000000
+  },
+  {
+   "kind": "http",
+   "ts": "2026-11-21T02:23:00",
+   "server": "hfs01",
+   "src_ip": "203.0.113.77",
+   "method": "PUT",
+   "path": "/uploads/cp_3.tgz",
+   "status": 200,
+   "cookie": null,
+   "bytes": 2000000
+  },
+  {
+   "kind": "http",
+   "ts": "2026-11-21T02:24:00",
+   "server": "hfs01",
+   "src_ip": "203.0.113.77",
+   "method": "PUT",
+   "path": "/uploads/cp_4.tgz",
+   "status": 200,
+   "cookie": null,
+   "bytes": 2000000
+  },
+  {
+   "kind": "http",
+   "ts": "2026-11-21T02:25:00",
+   "server": "hfs01",
+   "src_ip": "203.0.113.77",
+   "method": "PUT",
+   "path": "/uploads/cp_5.tgz",
+   "status": 200,
+   "cookie": null,
+   "bytes": 2000000
+  },
+  {
+   "kind": "flow",
+   "ts": "2026-11-21T03:00:00",
+   "src_ip": "10.20.5.15",
+   "dst_ip": "10.30.1.10",
+   "dst_port": 18190,
+   "bytes": 4096
+  },
+  {
+   "kind": "flow",
+   "ts": "2026-11-21T03:05:00",
+   "src_ip": "10.20.5.15",
+   "dst_ip": "10.30.1.11",
+   "dst_port": 18264,
+   "bytes": 4096
+  },
+  {
+   "kind": "flow",
+   "ts": "2026-11-21T03:00:00",
+   "src_ip": "10.20.5.15",
+   "dst_ip": "10.20.0.2",
+   "dst_port": 53,
+   "bytes": 4096
+  },
+  {
+   "kind": "flow",
+   "ts": "2026-11-21T09:00:00",
+   "src_ip": "10.40.2.8",
+   "dst_ip": "10.30.1.10",
+   "dst_port": 19009,
+   "bytes": 4096
+  }
+ ]
+}

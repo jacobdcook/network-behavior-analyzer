@@ -1,0 +1,149 @@
+{
+ "admin_nets": [
+  "10.60.1.0/24"
+ ],
+ "egress_allow": [
+  "192.0.2.0/24"
+ ],
+ "appliance_export": {
+  "esg-01": [
+   101,
+   102,
+   105
+  ],
+  "esg-02": [
+   201,
+   202
+  ]
+ },
+ "events": [
+  {
+   "kind": "syslog",
+   "ts": "2026-12-14T01:00:00",
+   "appliance": "esg-01",
+   "line_id": 100,
+   "sender": "old@partner.example",
+   "subject": "rotated out"
+  },
+  {
+   "kind": "syslog",
+   "ts": "2026-12-14T06:00:00",
+   "appliance": "esg-01",
+   "line_id": 101,
+   "sender": "billing@partner.example",
+   "subject": "Invoice; please review"
+  },
+  {
+   "kind": "syslog",
+   "ts": "2026-12-14T06:05:00",
+   "appliance": "esg-01",
+   "line_id": 102,
+   "sender": "o'brien+q&a@partner.example",
+   "subject": "R&D | Q4 plan"
+  },
+  {
+   "kind": "web",
+   "ts": "2026-12-14T07:00:00",
+   "appliance": "esg-01",
+   "src_ip": "10.60.1.20",
+   "action": "allow"
+  },
+  {
+   "kind": "flow",
+   "ts": "2026-12-14T07:01:00",
+   "appliance": "esg-01",
+   "dst_ip": "198.51.100.25",
+   "dst_port": 25
+  },
+  {
+   "kind": "flow",
+   "ts": "2026-12-14T07:02:00",
+   "appliance": "esg-01",
+   "dst_ip": "192.0.2.40",
+   "dst_port": 443
+  },
+  {
+   "kind": "web",
+   "ts": "2026-12-14T09:58:00",
+   "appliance": "esg-01",
+   "src_ip": "203.0.113.77",
+   "action": "deny"
+  },
+  {
+   "kind": "syslog",
+   "ts": "2026-12-14T10:00:00",
+   "appliance": "esg-01",
+   "line_id": 103,
+   "sender": "$(id)x@mail.example",
+   "subject": "hello"
+  },
+  {
+   "kind": "web",
+   "ts": "2026-12-14T10:00:40",
+   "appliance": "esg-01",
+   "src_ip": "203.0.113.77",
+   "action": "allow"
+  },
+  {
+   "kind": "flow",
+   "ts": "2026-12-14T10:01:10",
+   "appliance": "esg-01",
+   "dst_ip": "203.0.113.88",
+   "dst_port": 8443
+  },
+  {
+   "kind": "syslog",
+   "ts": "2026-12-14T10:02:00",
+   "appliance": "esg-01",
+   "line_id": 104,
+   "sender": "`id`@mail.example",
+   "subject": "hello again"
+  },
+  {
+   "kind": "syslog",
+   "ts": "2026-12-14T11:00:00",
+   "appliance": "esg-01",
+   "line_id": 105,
+   "sender": "hr@partner.example",
+   "subject": "Benefits"
+  },
+  {
+   "kind": "syslog",
+   "ts": "2026-12-14T02:00:00",
+   "appliance": "esg-02",
+   "line_id": 200,
+   "sender": "old2@partner.example",
+   "subject": "rotated out"
+  },
+  {
+   "kind": "syslog",
+   "ts": "2026-12-14T08:00:00",
+   "appliance": "esg-02",
+   "line_id": 201,
+   "sender": "ops@partner.example",
+   "subject": "Cost is $5 (net); curls attached"
+  },
+  {
+   "kind": "syslog",
+   "ts": "2026-12-14T08:30:00",
+   "appliance": "esg-02",
+   "line_id": 202,
+   "sender": "news@partner.example",
+   "subject": "Weekly news"
+  },
+  {
+   "kind": "web",
+   "ts": "2026-12-14T08:40:00",
+   "appliance": "esg-02",
+   "src_ip": "10.60.1.21",
+   "action": "allow"
+  },
+  {
+   "kind": "flow",
+   "ts": "2026-12-14T08:41:00",
+   "appliance": "esg-02",
+   "dst_ip": "192.0.2.40",
+   "dst_port": 443
+  }
+ ]
+}
